@@ -58,35 +58,6 @@
   </div>
 </main>
 
-<section class="section project-notes" id="build-notes">
-  <div class="wrap">
-    <div class="notes-grid">
-      <div class="notes-main">
-        <h2>Build notes</h2>
-        <h3>No framework, no build step</h3>
-        <p>Three files &mdash; one HTML, one stylesheet, one script. The whole thing is served straight from GitHub Pages. For a site that changes when someone adds an event, a build pipeline would be a tax on every edit and would give nothing back.</p>
-        <h3>A carousel without a carousel library</h3>
-        <p>The crew roster is a horizontally scrollable row with dot indicators. The dots are generated from whatever members exist in the markup, and the active one is worked out from scroll position on each frame, throttled through <code>requestAnimationFrame</code>. Adding a new member means adding one block of HTML &mdash; the navigation follows on its own.</p>
-        <h3>Calendar that filters in place</h3>
-        <p>Events carry a <code>data-type</code> of casual or tournament and the filter buttons toggle visibility against it. Same idea as the filters on this portfolio, which is where it came from.</p>
-      </div>
-      <aside class="notes-meta" aria-label="Project details">
-        <dl>
-          <dt>Stack</dt><dd>HTML, CSS, vanilla JavaScript</dd>
-          <dt>Hosting</dt><dd>GitHub Pages</dd>
-          <dt>Role</dt><dd>Built it and keep it running</dd>
-          <dt>Status</dt><dd>Live</dd>
-        </dl>
-      </aside>
-    </div>
-
-    <nav class="project-pager" aria-label="Other projects">
-      <a class="pager-prev" href="./zoom_and_broom.html"><span class="pager-label">&larr; Previous</span><span class="pager-title">Zoom and Broom</span></a>
-      <a class="pager-next" href="./reckoner.html"><span class="pager-label">Next &rarr;</span><span class="pager-title">Reckoner</span></a>
-    </nav>
-  </div>
-</section>
-
 <footer>
   <div class="wrap footer-inner">
     <p>&copy; 2026 David Butterworth</p>
